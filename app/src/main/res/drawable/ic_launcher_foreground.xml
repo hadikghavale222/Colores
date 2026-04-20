@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Adaptive icon foreground layer.
+
+  Rules followed:
+  1. Canvas is 108dp × 108dp — same as background layer
+  2. Logo image (ic_launcher_foreground_img) is already pre-sized to 432×432 px
+     with the Colores "C" centred in the 72dp safe zone (268px of actual artwork,
+     72px transparent padding on each side).
+  3. No gravity/scale distortion — bitmap fills the full 108dp canvas exactly.
+  4. Transparency preserved (ARGB WebP) so Android's shape mask clips correctly.
+-->
+<bitmap
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:src="@drawable/ic_launcher_foreground_img"
+    android:gravity="fill" />

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Adaptive Icon (API 26+)
+  ──────────────────────────────────────────────────────────────
+  • background: opaque #050505 shape — no transparency
+  • foreground: Colores spectrum-C logo, content within 72dp safe zone
+  • monochrome: single-alpha silhouette for Android 13+ themed icons
+  Both foreground layers are 108dp × 108dp as required by spec.
+-->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@drawable/ic_launcher_background" />
+    <foreground android:drawable="@drawable/ic_launcher_foreground" />
+    <monochrome android:drawable="@drawable/ic_launcher_monochrome" />
+</adaptive-icon>
